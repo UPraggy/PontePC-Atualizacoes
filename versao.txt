@@ -1,5 +1,5 @@
-versao=0.8.0
+versao=0.8.1
 arquivo=PontePC-Atualizar.exe
-tamanho=7065600
-sha256=536f14adee338dc234e848c9e00cecb1e548afb06add9d7974a1fb5048c06564
-novidades=Faz os pedidos direto, sem confirmação, e a fila anda sozinha. Ouve melhor o nome. Desenha, marca e dá zoom na tela. Cursor próprio com ícones, rolagem personalizável e botão de atualizar.
+tamanho=7254016
+sha256=443cefdadfbde1874d2b593243b59bb65ea8aaa25c6b62980b279255382aa93c
+novidades=Ouve melhor: escolhe sozinha o microfone que capta mais. Dá para continuar falando sem repetir o nome, com a página Chamada para personalizar. Vozes do Edge, cursor à escolha, vira ícone ao clicar fora, aviso de versão nova na barra e outras IAs: Claude Code do PC, chave da Anthropic, OpenAI, Gemini e mais.
