@@ -1,5 +1,5 @@
-versao=0.8.1
+versao=0.8.2
 arquivo=PontePC-Atualizar.exe
-tamanho=7254016
-sha256=443cefdadfbde1874d2b593243b59bb65ea8aaa25c6b62980b279255382aa93c
-novidades=Ouve melhor: escolhe sozinha o microfone que capta mais. Dá para continuar falando sem repetir o nome, com a página Chamada para personalizar. Vozes do Edge, cursor à escolha, vira ícone ao clicar fora, aviso de versão nova na barra e outras IAs: Claude Code do PC, chave da Anthropic, OpenAI, Gemini e mais.
+tamanho=7319552
+sha256=033f5ae9bfa8f9c4277fd473470232e99de60d75d64fd3dcd1e61181f50340c3
+novidades=Continua ouvindo durante e depois do pedido: chame de novo, ponha outro na fila, corrija ou diga "cancela", até por cima da voz dela. Números na tela para clicar no que não tem nome, rolar até achar um texto, menus do botão direito, da barra de tarefas e da bandeja.
