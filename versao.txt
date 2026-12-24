@@ -1,5 +1,5 @@
-versao=0.8.2
+versao=0.9.0
 arquivo=PontePC-Atualizar.exe
-tamanho=7319552
-sha256=033f5ae9bfa8f9c4277fd473470232e99de60d75d64fd3dcd1e61181f50340c3
-novidades=Continua ouvindo durante e depois do pedido: chame de novo, ponha outro na fila, corrija ou diga "cancela", até por cima da voz dela. Números na tela para clicar no que não tem nome, rolar até achar um texto, menus do botão direito, da barra de tarefas e da bandeja.
+tamanho=7394304
+sha256=b570c763829af663dee95b26bdd6005505f24c7dd740fbafb851cc74b8c7df03
+novidades=Sugestões enquanto você digita, com o que o Enter vai fazer. Agendamentos, como "todo dia às 9h, abra o Gmail". Frases novas: "de novo", "crie uma pasta", "abra o último download", "vá para a aba". Ouve e abre mais rápido, e o Claude deste PC pode ver a janela e agir, com a sua aprovação.
