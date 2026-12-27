@@ -1,5 +1,5 @@
-versao=0.9.0
+versao=0.9.1
 arquivo=PontePC-Atualizar.exe
-tamanho=7394304
-sha256=b570c763829af663dee95b26bdd6005505f24c7dd740fbafb851cc74b8c7df03
-novidades=Sugestões enquanto você digita, com o que o Enter vai fazer. Agendamentos, como "todo dia às 9h, abra o Gmail". Frases novas: "de novo", "crie uma pasta", "abra o último download", "vá para a aba". Ouve e abre mais rápido, e o Claude deste PC pode ver a janela e agir, com a sua aprovação.
+tamanho=7396352
+sha256=33d8251e10f96e785fe8b8a858cb08592941775badfb9e6ff94ddb8f0379816a
+novidades=Andrew Multilingual em português, leitura mais natural com acentos e pausas, autorização explícita da voz online e fallback para o PC.
