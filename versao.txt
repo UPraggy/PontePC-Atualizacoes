@@ -1,5 +1,5 @@
-versao=0.9.3
+versao=0.9.4
 arquivo=PontePC-Atualizar.exe
-tamanho=7418880
-sha256=f9d65c122ba0b1a530b6bdf56d972acb5c7e7ba9cbb581d8afa052d943a894af
-novidades=Ligar o Claude do seu plano em um botão. Campo para colar o token do plano, testado na hora. A chave que cobra por uso é recusada ali.
+tamanho=7424512
+sha256=7bb5065192eb2c79a6b58d39a638b572b0f0abc02e8ccdb60dba5ff050b38714
+novidades=Ouve quem fala em volume normal mesmo com zumbido no microfone. Clicar no microfone no meio da conversa agora é para falar, e não encerra. Frases não se perdem mais quando há uma pausa. Testar e ajustar compara todos os microfones.
