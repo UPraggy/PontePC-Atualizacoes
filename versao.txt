@@ -1,5 +1,5 @@
-versao=0.9.1
+versao=0.9.2
 arquivo=PontePC-Atualizar.exe
-tamanho=7396352
-sha256=33d8251e10f96e785fe8b8a858cb08592941775badfb9e6ff94ddb8f0379816a
-novidades=Andrew Multilingual em português, leitura mais natural com acentos e pausas, autorização explícita da voz online e fallback para o PC.
+tamanho=7407616
+sha256=807c50160c2e5cdef2600303a1382d8d6b21313aa8c4c6b5012e27536565dc8d
+novidades=Pergunta se a voz da internet pode falar. "Fazer agora" no agendamento perdido. "Leia a página inteira". Passo a passo para usar o plano do Claude ou do ChatGPT, sem pagar por uso.
