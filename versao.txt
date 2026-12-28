@@ -1,5 +1,5 @@
-versao=0.9.5
+versao=0.9.6
 arquivo=PontePC-Atualizar.exe
-tamanho=7447552
-sha256=4583a309e581263f3848f4e5b2988e314f4e8b38e7a60c0f45645b21ba0f61f1
-novidades=Não para mais de ouvir quando outro programa usa o microfone. Com a caixa minimizada, a resposta aparece na tela. E a Ponte aproveita a resposta da IA mesmo fora do formato.
+tamanho=7455744
+sha256=e5ea371daaa80a335ed289a0e6ae4c26e4ad5c3eb277bef1005b6b91f55661ef
+novidades=Dizer “tchau” encerra a conversa mesmo com a sala cheia. Depois de um grito, a Ponte continua atendendo quem chama em voz normal. E ela responde quando o nome é ouvido errado duas vezes.
