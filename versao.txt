@@ -1,5 +1,5 @@
-versao=0.9.2
+versao=0.9.3
 arquivo=PontePC-Atualizar.exe
-tamanho=7407616
-sha256=807c50160c2e5cdef2600303a1382d8d6b21313aa8c4c6b5012e27536565dc8d
-novidades=Pergunta se a voz da internet pode falar. "Fazer agora" no agendamento perdido. "Leia a página inteira". Passo a passo para usar o plano do Claude ou do ChatGPT, sem pagar por uso.
+tamanho=7418880
+sha256=f9d65c122ba0b1a530b6bdf56d972acb5c7e7ba9cbb581d8afa052d943a894af
+novidades=Ligar o Claude do seu plano em um botão. Campo para colar o token do plano, testado na hora. A chave que cobra por uso é recusada ali.
