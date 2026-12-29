@@ -1,5 +1,5 @@
-versao=0.9.6
+versao=0.9.7
 arquivo=PontePC-Atualizar.exe
-tamanho=7455744
-sha256=e5ea371daaa80a335ed289a0e6ae4c26e4ad5c3eb277bef1005b6b91f55661ef
-novidades=Dizer “tchau” encerra a conversa mesmo com a sala cheia. Depois de um grito, a Ponte continua atendendo quem chama em voz normal. E ela responde quando o nome é ouvido errado duas vezes.
+tamanho=7460352
+sha256=c800fdda755d1099e55f6f1e1e5c329e2c9f977d9134f1a7fc631c57ed9eb9e8
+novidades=A conversa fica aberta até você dizer tchau ou clicar no microfone. Um tchau ouvido sem certeza não encerra mais, e clicar no microfone já deixa a Ponte ouvindo.
