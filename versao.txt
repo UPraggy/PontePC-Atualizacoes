@@ -1,5 +1,5 @@
-versao=0.9.7
+versao=0.9.8
 arquivo=PontePC-Atualizar.exe
-tamanho=7460352
-sha256=c800fdda755d1099e55f6f1e1e5c329e2c9f977d9134f1a7fc631c57ed9eb9e8
-novidades=A conversa fica aberta até você dizer tchau ou clicar no microfone. Um tchau ouvido sem certeza não encerra mais, e clicar no microfone já deixa a Ponte ouvindo.
+tamanho=7465984
+sha256=b6ac8d2a25bb0a5522af9b92801ee2a24542fc4da96e91925f0e62f40519497c
+novidades=A voz Andrew não some mais no meio da conversa. Um card mostra o que a Ponte ouviu, o que está fazendo e a resposta, e o cursor dela aponta a janela que abriu.
